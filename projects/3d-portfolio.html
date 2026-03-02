@@ -1,0 +1,101 @@
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Carol Wu's Projects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style-main.css" />
+  </head>
+  <body>
+    <!-- navigation bar -->
+    <div class="navbar">
+      <a id="homepage" href="../index.html">Carol Wu</a>
+      <ul class="links-list">
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            href="../desk.html"
+            style="background-color: #e3e7d7; color: #7f9f8e"
+            >3D Site</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../about-me.html">About Me</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../projects.html">Projects</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- content container -->
+     <div class="content-container">
+            <img class="project-thumbnail" src="/public/thumbnail_site.png"/>
+        <h1>3D Portfolio Site</h1>
+        <p>Summer 2025</p>
+        <p>
+            Portfolio website made in a 3D space. 
+        </p>
+        <p>
+            <span style="font-weight: 700;">Skills: </span> 3D Modeling, Front End Web Develeopment, User Design </br>
+            <span style="font-weight: 700;">Tools Used: </span> Blender Modeling, HTML, CSS, Javascript, Three.js
+        </p>
+        <h2>Overview</h2>
+        <p>
+            In my endless endeavor to make things more fun and interactive, I wanted to combine 3D modeling and front 
+            end web development to make a site! This project was a big learning opportunity for me, as it was the first website 
+            that I deployed to be public facing.
+        </p>
+        <h2>Final Product</h2>
+        <p><a href="../desk.html">Link to site</a></p>
+        <p>In page site demo:</p>
+        <div class="iframe-wrapper">
+          <iframe style="display: block; margin: 0 auto;" width = "100%" height="100%" src="/desk.html"></iframe>
+        </div>
+        <h2>Ideation</h2>
+        <p>
+             When I was starting to look into Three.js, I saw a lot of portfolio websites on their examples page. Many of 
+             these portfolio resemebled their desk or setup, and I was inspired to create my own take on this! After following 
+             the documentation website's tutorials and feeling more comfortable with the Three.js package, I got straight to 
+             work modeling my desk.
+        </p>
+        <h2>Process</h2>
+        <p>
+          When modeling my desk, I thought the user navigation. On one hand, I intended for this to be a more playful 
+          version of a traditional portfolio site. A site where you could explore and appreciate the site as itself, not 
+          only as a vessel for the information it holds. The main navigation of the website is by using the WASD or arrow 
+          buttons to control a mouse on my desk, the front area is pretty open and the different pages are easy to navigate 
+          to. 
+        </p>
+        <p>
+          Once the model was completed, I loaded it into the webpage with Three.js. Then came the animations, mouse movement, 
+          and hitboxes. These were all made with Javascript. The biggest challenge in this process was doing the hitboxes. It 
+          required me to create a new model with objects for the hitbox and edit the normal map. Then the mouse needed it's own 
+          hitbox too. This took a while as it was something new that I haven't tried before.
+        </p>
+        <div class="meowdy-sketches">
+            <img class="meowdy-doc" src="/public/doc_site1.png">
+            <img class="meowdy-doc" src="/public/doc_site2.png">
+            <img class="meowdy-doc" src="/public/doc_site3.png">
+        </div>
+        <p >
+          After all the 3D elements were done, it was time to move onto the HTML elements in the page. To make the site more like 
+          a game, I decided for the different pages to be modals that popped up once clicked. This was so the user wouldn't 
+          immediately be transported to another page, and could still see the 3D in the background. Because the nature of project 
+          pages are that they are long and more in detail, I decided to have those link back to my 2D pages. It would be 
+          nice to have it integrated into the 3D site as well, so if I decide to update this project in the future, I will definitely 
+          work on this aspect.
+        </p>
+        <a style="align-self: center; margin: 10vh;" href="../projects.html"><button id="projects-button">Back to all projects</button></a>
+
+     </div>
+  </body>
+</html>
